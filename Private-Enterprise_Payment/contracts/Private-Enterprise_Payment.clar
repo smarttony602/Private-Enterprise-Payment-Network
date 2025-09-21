@@ -68,7 +68,6 @@
     (ok true)
   )
 )
-
 (define-public (unfreeze-account (account principal))
   (begin
     (asserts! (is-admin tx-sender) ERR_UNAUTHORIZED)
