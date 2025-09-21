@@ -286,7 +286,6 @@
     )
   )
 )
-
 ;; Emergency Functions
 (define-public (emergency-pause)
   (begin
