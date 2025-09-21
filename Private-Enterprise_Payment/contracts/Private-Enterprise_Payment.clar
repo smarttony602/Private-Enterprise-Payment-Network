@@ -216,7 +216,6 @@
     )
   )
 )
-
 ;; Read-only Functions
 (define-read-only (get-balance (account principal))
   (default-to u0 (map-get? account-balances account))
