@@ -76,7 +76,6 @@
     (ok true)
   )
 )
-
 ;; Account Management
 (define-public (create-account (account principal) (initial-balance uint))
   (begin
