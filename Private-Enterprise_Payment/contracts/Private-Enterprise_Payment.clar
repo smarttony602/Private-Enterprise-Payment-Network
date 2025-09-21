@@ -118,7 +118,6 @@
     )
   )
 )
-
 ;; Payment Functions
 (define-public (transfer (to principal) (amount uint) (memo (string-ascii 256)))
   (begin
